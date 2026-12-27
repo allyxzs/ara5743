@@ -1,0 +1,33 @@
+{
+ "n": 5743,
+ "name": "Community Museums Guide",
+ "function": "Interactive community museums guide with educational guidance, myths and truths and FAQs",
+ "palette": "#fb8500",
+ "layout": "shelf",
+ "port": 57430,
+ "defaults": [
+  28.0,
+  7.0,
+  1.0,
+  9.0
+ ],
+ "result": [
+  21.0,
+  2.33,
+  16.0,
+  25.0
+ ],
+ "inputs": [
+  "Topics to learn (community museum exhibits)",
+  "Topics already covered",
+  "Topics per week",
+  "Weeks of study"
+ ],
+ "outputs": [
+  "Topics left",
+  "Needed per week",
+  "Projected covered",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M18 42 L60 20 L102 42 M24 42 v8 h72 v-8 M32 58 v34 M52 58 v34 M68 58 v34 M88 58 v34 M22 100 h76\" fill=\"none\" stroke=\"#fb8500\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"60\" cy=\"34\" r=\"5\" fill=\"#fb8500\"/></svg>"
+}
